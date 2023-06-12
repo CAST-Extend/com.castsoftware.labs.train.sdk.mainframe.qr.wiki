@@ -93,8 +93,9 @@ Only purpose : read the python module to understand the code and try to replicat
 <a name="rules"></a>
 ## List of quality rules
 
-2115000 - Avoid loops with always true exit condition  
-
+2671000 - Avoid redefining paragraph
+2671002 - Avoid occurs dependending on non binary data
+2671004 - Section should be terminated by an empty paragraph
 
 
 
