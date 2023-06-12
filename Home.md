@@ -32,8 +32,8 @@ This extension provides a set of simple quality rules, aimed to quick-start new 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-Releases 1.0.0 is compatible with **all AIP versions from 8.3.26** and above.    
-It requires Mainframe Analyzer extension v1.0.0 or above.
+Releases 1.0.0 is compatible with **all AIP versions from 8.3.26** and above.   (Dependency : `CAST AIP (>= 8.3.26)` ) 
+It requires Mainframe Analyzer extension v1.0.0-funcrel or above. (Dependency : `Mainframe Analyzer (>= 1.0.0-funcrel)` )
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
@@ -92,11 +92,13 @@ Only purpose : read the python module to understand the code and try to replicat
 
 <a name="rules"></a>
 ## List of quality rules
+The following rules are computed by this extension:   
 
-2671000 - Avoid redefining paragraph
-2671002 - Avoid occurs dependending on non binary data
-2671004 - Section should be terminated by an empty paragraph
-
+| metric_id   | rule name                                                         | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2671000     | Avoid redefining paragraph                                                                    |
+| 2671002     | Avoid occurs dependending on non binary data                                                  |
+| 2671004     | Section should be terminated by an empty paragraph                                            |
 
 
 <a name="KnownIssues"></a>
