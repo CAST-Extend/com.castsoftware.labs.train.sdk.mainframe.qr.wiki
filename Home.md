@@ -114,8 +114,9 @@ Only purpose : read the python module to understand the code and try to replicat
 <a name="RNs"></a>
 ## Release Notes
 
-## Version 1.0.0 Release Notes
+## Version 1.0.1 Release Notes
 * First public release, based on provided samples from SDK github repo   
 
-
+## Version 1.1.0 Release Notes
+* Small fix
 
